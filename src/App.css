@@ -1,0 +1,140 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  margin-bottom: 4%;
+  color: white;
+}
+
+body{
+  display: flex;
+  justify-content: center;
+}
+
+.logo{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 20px;
+  cursor: pointer;
+
+}
+.logo-div{
+  display: flex;         
+  justify-content: space-between;
+  gap: 15px; 
+}
+
+.page{
+  width: 400px;
+  border: 1px solid black;
+  padding: 0.8rem;
+  border-radius: 10px;
+  height: 100vh;
+  background-color: black;
+}
+
+
+.profile-section{
+  display: flex;
+  justify-content: space-between;
+  padding: 20px;
+  cursor: pointer;
+}
+
+.profile-img{
+  background-color: rgb(75, 28, 28);
+  width: 100px;              
+  height: 100px;
+  border-radius: 50%;
+  cursor: pointer;
+}
+
+.profile-info {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 10px;
+}
+
+.follow-section{
+  display: flex;
+  gap: 10px;
+
+}
+.button-group{
+  
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+
+}
+
+.button-group>button{
+  background-color: hsla(0, 0%, 30%);
+  width: 50%;
+  padding: 12px;
+  border-radius: 20px;
+  border: none;
+  cursor: pointer;
+}
+
+.button-group>button:hover{
+  background-color: hsla(0, 0%, 45%);
+}
+
+
+.posts-grid {
+  display: grid;
+  grid-template-columns: repeat(1, 1fr); 
+  gap: 10px;
+  padding: 15px;
+}
+
+.post-box {
+  background-color: rgb(78, 28, 28);
+  border-radius: 10px;
+  height: 100px; 
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-weight: bold;
+  text-transform: capitalize;
+  cursor: pointer;
+  
+}
+
+.post-box:hover {
+  background-color: hsla(0, 0%, 35%);
+ 
+}
+
+
+
+
+
+.tab-nav{
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.tab-nav>button{
+  width: 33%;
+  background-color: hsla(0, 0%, 30%);
+  padding: 5px;
+  border-radius: 3px;
+  border: none;
+  cursor: pointer;
+}
+
+.tab-nav>button:hover{
+  background-color: hsla(0, 0%, 45%);
+}
+
+.navbar{
+  display: flex;
+  justify-content: space-between;
+  cursor: pointer;
+}
+
